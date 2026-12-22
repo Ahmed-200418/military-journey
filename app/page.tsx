@@ -23,6 +23,7 @@ import {
 import { AnimatedCounter } from "./components/AnimatedCounter";
 import { LiveClock, LiveCountdown } from "./components/LiveTicker";
 import { Reveal } from "./components/Reveal";
+import { ServiceCalendar } from "./components/ServiceCalendar";
 import {
   HOLIDAYS,
   LEAVE_DURATION,
@@ -729,6 +730,11 @@ export default function Home() {
           </Reveal>
         </div>
       </section>
+
+      {/* Interactive Service, Leave & Occasions Calendar */}
+      <Reveal delay={100}>
+        <ServiceCalendar leaves={leaves} today={today} />
+      </Reveal>
 
       {/* Holidays & Occasions Section */}
       <Reveal delay={100}>
